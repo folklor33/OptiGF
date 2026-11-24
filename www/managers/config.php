@@ -42,18 +42,18 @@ define('CURRENT_APP_SHA256', '736a0bc500a1479e74697c44a8627e6eb2ad7f1256f27c4c01
 // ZIP d'injection (icônes, polices, GF_61Hz... : ressources non reconstruites par le launcher), servi par download.php
 // sous le nom injection/<variant>/<version>.zip. Format AAAAMMJJxx = date d'ajout du ZIP. Indépendant de CURRENT_MODS_COMPILED :
 // pour publier un nouveau ZIP, le déposer sous un nouveau nom puis changer cette valeur.
-define('CURRENT_INJECTION_ZIP_COMPILED', '2026110306');
+define('CURRENT_INJECTION_ZIP_COMPILED', '2026112402');
 define('CURRENT_INJECTION_ZIP_UNCOMPILED', 'none');
 
 // Version des modifications servies par le type "mods" (listes, traductions, patchs ; format AAAAMMJJxx).
 // À incrémenter à chaque publication du dossier injection/compiled/mods/ : version affichée par le launcher et nom de son cache local
 // (les fichiers modifiés sont de toute façon retéléchargés : leur SHA-256 est recalculé à chaque requête).
-define('CURRENT_MODS_COMPILED', '2026111501');
+define('CURRENT_MODS_COMPILED', '2026112401');
 
 // ZIP des UI (ui/<variant>/<version>.zip), même principe que les ZIP d'injection
-define('CURRENT_UI_TRAPWORLD', '0000000000');
-define('CURRENT_UI_VANILLA', '2026092401');
-define('CURRENT_UI_VLIK', '2026092401');
+define('CURRENT_UI_VANILLA', '2026112401');
+define('CURRENT_UI_VLIK', '');
+define('CURRENT_UI_TRAPWORLD', '');
 
 // Détection automatique du chemin de base pour les URLs
 // En production: "/" | En dev avec sous-dossier: "/www/"

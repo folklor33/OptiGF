@@ -129,9 +129,5 @@
       }
     ]
   },
-  "replaceWhole": [
-    "data/translate/fr/t_item.ini",
-    "data/translate/fr/t_activity.ini",
-    "data/translate/fr/t_collection.ini"
-  ]
+  "replaceWhole": []
 }

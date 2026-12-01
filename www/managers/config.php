@@ -48,7 +48,7 @@ define('CURRENT_INJECTION_ZIP_UNCOMPILED', 'none');
 // Version des modifications servies par le type "mods" (listes, traductions, patchs ; format AAAAMMJJxx).
 // À incrémenter à chaque publication du dossier injection/compiled/mods/ : version affichée par le launcher et nom de son cache local
 // (les fichiers modifiés sont de toute façon retéléchargés : leur SHA-256 est recalculé à chaque requête).
-define('CURRENT_MODS_COMPILED', '2026112401');
+define('CURRENT_MODS_COMPILED', '2026120101');
 
 // ZIP des UI (ui/<variant>/<version>.zip), même principe que les ZIP d'injection
 define('CURRENT_UI_VANILLA', '2026112401');

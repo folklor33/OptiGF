@@ -1,5 +1,5 @@
 {
-  "$comment": "Profil SERVI par l'API (mods/profile.json) : identique au profil par defaut embarque (mods-profile.json) + les options trimIdNewlines (T_Item : ID precede d'une ligne vide, ex. 16372) et appendMissing (T_PointAbility : ID du mod absent du vanilla, ex. 610), et en bas la liste replaceWhole (fichiers .ini du dossier data/ du serveur injectes en entier, a la place de la reconstruction et des patchs : fichiers officiels errones). Le profil par defaut reste strictement celui des outils d'origine (test golden).",
+  "$comment": "Profil SERVI par l'API (mods/profile.json) : identique au profil par defaut embarque (mods-profile.json) + les options trimIdNewlines (T_Item : ID precede d'une ligne vide, ex. 16372) et appendMissing (T_PointAbility et T_Enchant : ID du mod absent du vanilla, ex. 610, 945904), et en bas la liste replaceWhole (fichiers .ini du dossier data/ du serveur injectes en entier, a la place de la reconstruction et des patchs : fichiers officiels errones). Le profil par defaut reste strictement celui des outils d'origine (test golden).",
   "profileVersion": 1,
   "c": {
     "encoding": "big5-dbcs",
@@ -93,7 +93,8 @@
       {
         "mod": "T_Enchant.ini",
         "path": "data/translate/{lang}/t_enchant.ini",
-        "pipes": 5
+        "pipes": 5,
+        "appendMissing": true
       },
       {
         "mod": "T_Item.ini",

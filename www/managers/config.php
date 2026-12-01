@@ -52,8 +52,8 @@ define('CURRENT_MODS_COMPILED', '2026120101');
 
 // ZIP des UI (ui/<variant>/<version>.zip), même principe que les ZIP d'injection
 define('CURRENT_UI_VANILLA', '2026112401');
-define('CURRENT_UI_VLIK', '');
-define('CURRENT_UI_TRAPWORLD', '');
+define('CURRENT_UI_VLIK', '2026112401');
+define('CURRENT_UI_TRAPWORLD', '2026112401');
 
 // Détection automatique du chemin de base pour les URLs
 // En production: "/" | En dev avec sous-dossier: "/www/"

@@ -32,9 +32,9 @@ define('ENVIRONMENT', $env['app']['environment'] ?? 'development');
 // À mettre à jour manuellement lors de nouvelles releases
 
 // Version de l'application (correspond au User-Agent attendu)
-define('CURRENT_APP_VERSION', "OptiGF Launcher vb/v3.1.0");
+define('CURRENT_APP_VERSION', "OptiGF Launcher vb/v3.2.0");
 define('FILENAME', "OptiGF.exe");
-define('CURRENT_APP_SHA256', '736a0bc500a1479e74697c44a8627e6eb2ad7f1256f27c4c01d4e67336258ce6');
+define('CURRENT_APP_SHA256', '4a665407503ed7bd3fa2ab75cf84322d4d5e01b797d802277697e740774e54e9');
 // Empreinte SHA-256 de l'exe déposé dans DOWNLOAD_PATH/exe/FILENAME, affichée par build-protected.ps1 (avec les deux lignes ci-dessus).
 // Vide ou différente du fichier déposé : pas de mise à jour automatique, et download.exe.php refuse de servir un fichier différent.
 // Un launcher dont l'empreinte est égale à celle-ci se considère à jour, quelle que soit CURRENT_APP_VERSION (pas de boucle).
